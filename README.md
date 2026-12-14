@@ -1,12 +1,39 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Clean Corp 🧼
 
-Currently, two official plugins are available:
+**Company website for an eco-friendly detergent brand: powerful cleaning that is gentle on fabrics and the planet.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-## Expanding the ESLint configuration
+</div>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+## Overview
+
+Clean Corp's website presents the brand, its eco-friendly 🌱 detergent range and how to get in touch.
+
+## Features
+
+- Home page with brand story
+- Products page
+- About and Contact pages
+- Responsive header and footer
+
+## Tech stack
+
+React · Vite · CSS
+
+## Run locally
+
+```bash
+git clone https://github.com/Riham-Awol/detergent-company-website.git
+cd detergent-company-website
+npm install
+npm run dev
+# open http://localhost:5173
+```
+
+## Author
+
+**Riham Awol**: [GitHub](https://github.com/Riham-Awol)
